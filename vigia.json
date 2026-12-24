@@ -1,0 +1,36 @@
+{
+ "salud": [
+  {
+   "campana": "Tábita",
+   "semaforo": "pausa",
+   "fecha": "2026-12-24T09:47:00-06:00",
+   "nota": "En pausa por decisión del equipo; vuelve con videos nuevos."
+  },
+  {
+   "campana": "Ameka",
+   "semaforo": "amarillo",
+   "fecha": "2026-12-24T09:47:00-06:00",
+   "costo": 165.0,
+   "gastado": 10518.0,
+   "autorizado": 15000.0,
+   "ritmo": "en ritmo",
+   "fin": "2027-01-04",
+   "nota": "Gasta lo planeado. El costo por conversación de la semana quedó apenas arriba del objetivo de $160."
+  },
+  {
+   "campana": "Aurum",
+   "semaforo": "verde",
+   "fecha": "2026-12-24T09:47:00-06:00",
+   "costo": 91.0,
+   "gastado": 13020.0,
+   "autorizado": 26000.0,
+   "ritmo": "en ritmo",
+   "fin": "2027-01-08",
+   "nota": "59 conversaciones en 7 días, muy por debajo del costo objetivo. Se vigila la calidad de los interesados."
+  }
+ ],
+ "acciones": [],
+ "propuestas": [],
+ "fuentes": [],
+ "actualizado": "2026-12-24T09:47:00-06:00"
+}

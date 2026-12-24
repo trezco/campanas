@@ -9,6 +9,20 @@
 <meta name="description" content="Reporte de campañas de Trezco Master Broker.">
 <meta name="robots" content="noindex"><style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}
 /* bitácora */
+.bt-h2{font-size:13px;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:10px 0 -4px}
+.bt-sal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bt-s{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0;border-top:3px solid var(--sm)}
+.bt-s.verde{--sm:var(--ok)}.bt-s.amarillo{--sm:#E0B24A}.bt-s.rojo{--sm:var(--bad)}.bt-s.pausa{--sm:var(--hair-2)}
+.bt-s header{display:flex;align-items:center;justify-content:space-between;gap:10px}.bt-s header b{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.bt-s .sm{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:500;color:var(--sm)}.bt-s.pausa .sm{color:var(--muted)}
+.bt-s .sm::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--sm)}
+.bt-s .nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bt-s .nums b{display:block;font-size:20px;font-weight:600;letter-spacing:-.03em;line-height:1.1}.bt-s .nums span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
+.bt-s .bar{height:5px;border-radius:99px;background:var(--hair);overflow:hidden}.bt-s .bar i{display:block;height:100%;background:var(--sm);border-radius:99px}
+.bt-s p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.5}.bt-s small{font-size:12px;color:var(--muted)}
+.bt-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bt-c{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.bt-c>b{font-size:15.5px;font-weight:600}.bt-c ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}.bt-c li{font-size:13.5px;color:var(--ink-2);line-height:1.45;display:flex;flex-direction:column;gap:3px}.bt-c li em{font-style:normal;font-size:12px;color:var(--muted)}.bt-c .big{font-size:30px;font-weight:600;letter-spacing:-.03em;line-height:1}.bt-c .big small{font-size:13.5px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:6px}
+@media (max-width:820px){.bt-sal,.bt-2{grid-template-columns:1fr}}
 .bt-k .kpi b{font-size:28px;font-weight:600;letter-spacing:-.03em;line-height:1.1}
 .bt-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;font-size:13px;color:var(--ink-2)}
 .bt-top .pulse{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ok);font-weight:600}
@@ -594,10 +608,18 @@ const R={
   const rows=(t,a,cl)=>a&&a.length?`<dt>${t}</dt>`+a.map(x=>`<dd${cl?` class="${cl}"`:''}>${esc(x)}</dd>`).join(''):'';
   let day='';const list=es.map(e=>{const d=new Date(e.fecha);const dl=d.toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'});const hd=dl!==day?`<div class="bt-day">${dl}</div>`:'';day=dl;
     return hd+`<article class="bt-e"><time>${d.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})}</time><h3>${esc(e.titulo)} ${chip(e)} <span class="chip mid">${esc(nom[e.tarea]||e.tarea)}</span></h3><div class="bd"><dl>${rows('Revisó',e.reviso)}${rows('Encontró',e.encontro)}${rows('Hizo solo',e.hizo,'hz')}${rows('Propone',e.propone)}${rows('Novedad',e.mejora)}</dl></div></article>`}).join('');
+  const money=n=>'$'+Math.round(n).toLocaleString('es-MX');const SM={verde:'En orden',amarillo:'En observación',rojo:'Requiere acción',pausa:'En pausa'};const fd=d=>new Date(d+'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'short'});
+  let vig='';if(VIG){const V=VIG,ev=(V.acciones||[]).filter(x=>x.veredicto),ok=ev.filter(x=>x.veredicto==='funciono').length,pend=(V.acciones||[]).length-ev.length,pr=(V.propuestas||[]).filter(x=>x.estado==='pendiente'),fu=(V.fuentes||[]).filter(x=>x.aplica);
+    vig=((V.salud||[]).length?`<div class="bt-h2">Salud de las campañas</div><div class="bt-sal">${V.salud.map(x=>{const pct=x.autorizado?Math.min(100,Math.round(x.gastado/x.autorizado*100)):0;return `<div class="bt-s ${x.semaforo}"><header><b>${esc(x.campana)}</b><span class="sm">${SM[x.semaforo]||''}</span></header>${x.semaforo!=='pausa'?`<div class="nums"><div><b>${x.costo!=null?money(x.costo):'—'}</b><span>por conversación · 7 días</span></div><div><b>${esc(x.ritmo||'—')}</b><span>gasto contra el plan</span></div></div>${x.autorizado?`<div class="bar"><i style="width:${pct}%"></i></div><small>${money(x.gastado)} de ${money(x.autorizado)}${x.fin?' · termina el '+fd(x.fin):''}</small>`:''}`:''}${x.nota?`<p>${esc(x.nota)}</p>`:''}</div>`}).join('')}</div>`:'')+
+    `<div class="bt-2"><div class="bt-c"><b>¿Funcionó lo que hizo?</b>${ev.length?`<div class="big">${ok} de ${ev.length}<small>cambios mejoraron el resultado</small></div>`:`<p class="src">Cada cambio automático se vuelve a medir a los 3 días para saber si mejoró el resultado. Aún no hay cambios por evaluar.</p>`}${pend?`<small style="color:var(--muted);font-size:12px">${pend} en observación</small>`:''}<ul>${ev.slice(-3).reverse().map(x=>`<li>${esc(x.que)}<em>${esc(x.metrica)}: ${money(x.antes)} → ${money(x.despues)} · ${x.veredicto==='funciono'?'mejoró':x.veredicto==='no'?'no mejoró':'sin cambio claro'}</em></li>`).join('')}</ul></div>
+    <div class="bt-c"><b>Esperando decisión</b>${pr.length?`<ul>${pr.slice(0,4).map(x=>`<li>${esc(x.texto)}<em>${esc(x.campana)} · propuesta el ${fd(x.fecha)}${x.porque?' · '+esc(x.porque):''}</em></li>`).join('')}</ul>`:`<p class="src">Nada pendiente: todo lo que se podía resolver solo ya está resuelto.</p>`}${fu.length?`<small style="color:var(--muted);font-size:12px">${fu.length} novedades de Meta aplicables encontradas hasta hoy</small>`:''}</div></div>`}
   return vh('Bitácora','El sistema revisa, corrige y busca mejoras todos los días','Cada revisión automática queda anotada aquí: qué se revisó, qué se encontró, qué se corrigió sin intervención y qué se propone.')+
   `<div class="bt-top"><span class="pulse">Activo</span><span>Última revisión ${es[0]?ago(es[0].fecha):'—'}</span><span>En marcha desde el ${new Date(B.desde+'T12:00:00').toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'})}</span></div>
   <div class="kpis bt-k"><div class="kpi"><span class="l">Revisiones hechas</span><b>${c.corridas||0}</b></div><div class="kpi"><span class="l">Correcciones automáticas</span><b>${c.automaticas||0}</b></div><div class="kpi"><span class="l">Mejoras propuestas</span><b>${c.propuestas||0}</b></div><div class="kpi"><span class="l">Novedades de Meta revisadas</span><b>${c.mejoras||0}</b></div></div>
+  ${vig}
+  <div class="bt-h2">Rutinas</div>
   <div class="bt-rut">${(B.rutinas||[]).map(r=>{const l=last(r.id);return `<div class="bt-r"><em>${esc(r.cuando)}</em><b>${esc(r.nombre)}</b><span>${esc(r.que)}</span><small>${l?'Última: '+ago(l.fecha)+' · '+esc(l.titulo):'Aún sin primera corrida'}</small></div>`}).join('')}</div>
+  <div class="bt-h2">Registro</div>
   <div class="bt-list">${list||'<p class="src">Todavía no hay revisiones registradas.</p>'}</div>`},
  socios(){const s=D.socios;
   return vh('Decisiones de los socios','Sin estos puntos, las metas del mes no se sostienen',esc(s.intro))+
@@ -701,7 +723,8 @@ function bindEditor(){const ta=$('#json'),msg=$('#msg');ta.value=JSON.stringify(
 
 /* ---------- arranque ---------- */
 if('serviceWorker' in navigator && !/claude\.ai$/.test(location.hostname)){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
-let LIVE=null,LEADS=null,BIT=null;
+let LIVE=null,LEADS=null,BIT=null,VIG=null;
+fetch('vigia.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{VIG=j;if(location.hash==='#bitacora')show('bitacora')}).catch(()=>{});
 fetch('bitacora.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{BIT=j;if(location.hash==='#bitacora')show('bitacora')}).catch(()=>{});
 fetch('leads.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{LEADS=j;if(location.hash==='#live')show('live')}).catch(()=>{});
 fetch('live.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{LIVE=j;if(location.hash==='#live')show('live')}).catch(()=>{});

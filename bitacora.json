@@ -11,8 +11,8 @@
   {
    "id": "vigia",
    "nombre": "Vigía de campañas",
-   "cuando": "Todos los días · 7:14 am",
-   "que": "Revisa las dos cuentas de Meta, compara el gasto contra el plan del mes, corrige el ritmo, apaga lo que quema dinero, actualiza la pestaña Live e investiga una novedad de Meta."
+   "cuando": "Todos los días · 7:14 am y guardia a las 3:14 pm",
+   "que": "Revisa las dos cuentas de Meta, compara el gasto contra el plan, corrige el ritmo, apaga lo que quema dinero y mide a los 3 días si cada cambio funcionó. Cada mañana investiga una novedad de Meta."
   },
   {
    "id": "lunes",

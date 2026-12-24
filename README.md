@@ -16,3 +16,6 @@ El Resumen compara cada número con el periodo anterior de `data.json` y muestra
 
 ## Datos automáticos
 `.github/workflows/live.yml` corre cada 3 h: `scripts/fetch_live.py` (Meta → live.json) y `scripts/fetch_odoo.py` (Odoo → leads.json). Secrets: META_TOKEN, ODOO_LOGIN, ODOO_API_KEY.
+
+## Memoria del Vigía
+`vigia.json` guarda la salud por campaña, cada cambio automático y su resultado a los 3 días, las propuestas abiertas y las fuentes ya revisadas. Se maneja con `python3 scripts/vigia.py` (ver ayuda en el archivo) y se muestra en la pestaña Bitácora.
