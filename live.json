@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T09:38-06:00",
+ "actualizado": "2026-12-24T15:15-06:00",
  "fuente": "Meta Ads · conversaciones de WhatsApp iniciadas (7 días)",
  "automatico": true,
  "campanas": [
@@ -13,10 +13,10 @@
    "presupuestoDiario": 385.0,
    "fin": "2027-01-04",
    "acumulado": {
-    "gasto": 10517.92,
+    "gasto": 10574.98,
     "conversaciones": 71,
-    "impresiones": 68438,
-    "clics": 1589
+    "impresiones": 68807,
+    "clics": 1595
    },
    "dias": [
     {
@@ -56,17 +56,17 @@
     },
     {
      "fecha": "2026-12-23",
-     "gasto": 352.9,
+     "gasto": 354.54,
      "conversaciones": 2,
-     "impresiones": 2488,
-     "clics": 63
+     "impresiones": 2497,
+     "clics": 64
     },
     {
      "fecha": "2026-12-24",
-     "gasto": 32.8,
+     "gasto": 88.22,
      "conversaciones": 0,
-     "impresiones": 145,
-     "clics": 2
+     "impresiones": 505,
+     "clics": 7
     }
    ]
   },
@@ -80,10 +80,10 @@
    "presupuestoDiario": 850.0,
    "fin": "2027-01-08",
    "acumulado": {
-    "gasto": 13020.13,
+    "gasto": 13128.56,
     "conversaciones": 126,
-    "impresiones": 39459,
-    "clics": 2072
+    "impresiones": 40364,
+    "clics": 2088
    },
    "dias": [
     {
@@ -123,17 +123,17 @@
     },
     {
      "fecha": "2026-12-23",
-     "gasto": 678.33,
+     "gasto": 680.53,
      "conversaciones": 8,
-     "impresiones": 5467,
-     "clics": 171
+     "impresiones": 5500,
+     "clics": 172
     },
     {
      "fecha": "2026-12-24",
-     "gasto": 26.64,
+     "gasto": 132.87,
      "conversaciones": 0,
-     "impresiones": 213,
-     "clics": 2
+     "impresiones": 1085,
+     "clics": 17
     }
    ]
   }
