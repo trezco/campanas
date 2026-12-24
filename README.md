@@ -5,8 +5,10 @@ Reporte de campañas de Trezco Master Broker. Sitio estático: `index.html` (app
 Para un reporte nuevo: editar `data.json` (agregar un elemento a `periodos`). El diseño no se toca.
 
 ## Live
-`live.json` alimenta la pestaña **Live** (últimos 7 días por campaña, directo de Meta Ads). Se regenera con
-`python3 scripts/build_live.py --daily <filas por día> --total <acumulados> --out live.json` a partir de los resultados crudos de `ads_get_ad_entities` y se publica con un push a `main`.
+`live.json` alimenta la pestaña **Live** (últimos 7 días por campaña). La revisión diaria lo regenera con `python3 scripts/build_live.py --entrada "<cuenta>" <diario.json> <total.json>` (una --entrada por cuenta, resultados del conector de Meta) y lo publica con un push a `main`.
+
+## Bitácora
+`bitacora.json` alimenta la pestaña **Bitácora**. Cada rutina automática agrega su corrida con `python3 scripts/bitacora_add.py` (ver ayuda en el archivo). Es pública: nunca nombres ni teléfonos de clientes.
 
 ## Estructura (nov 2026)
 6 pestañas: Resumen · Live · Desarrollos (incluye indicadores, anuncios y eventos) · Leads (embudo, respuesta y Odoo en vivo) · Plan y presupuesto (plan, presupuesto, calendario) · Decisiones. Las vistas viejas siguen accesibles por #indicadores, #embudo, #respuesta, #anuncios, #eventos, #presupuesto, #calendario, #evidencia.

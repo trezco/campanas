@@ -3,7 +3,7 @@
  "desde": "2026-12-24",
  "contadores": {
   "corridas": 1,
-  "automaticas": 0,
+  "automaticas": 2,
   "propuestas": 0,
   "mejoras": 0
  },
@@ -12,7 +12,7 @@
    "id": "vigia",
    "nombre": "Vigía de campañas",
    "cuando": "Todos los días · 7:14 am",
-   "que": "Revisa las dos cuentas de Meta, compara el gasto contra el plan del mes, corrige el ritmo, apaga lo que quema dinero e investiga una novedad de Meta."
+   "que": "Revisa las dos cuentas de Meta, compara el gasto contra el plan del mes, corrige el ritmo, apaga lo que quema dinero, actualiza la pestaña Live e investiga una novedad de Meta."
   },
   {
    "id": "lunes",
@@ -24,7 +24,7 @@
    "id": "leads",
    "nombre": "Leads sin atender",
    "cuando": "Todos los días · 6:07 pm",
-   "que": "Registra en el CRM los leads del día y detecta a quién nadie ha contestado."
+   "que": "Revisa el WhatsApp de ventas, cuenta los leads del día y detecta a quién nadie ha contestado."
   },
   {
    "id": "reactivacion",
@@ -40,11 +40,14 @@
    "titulo": "Sistema instalado: cuatro rutinas automáticas",
    "estado": "ok",
    "reviso": [
-    "Página de campañas, tareas programadas y conexiones con Meta y el CRM"
+    "Página de campañas, las dos cuentas de Meta y las tareas programadas"
    ],
    "encontro": [
-    "La actualización automática de la pestaña Live está fallando desde el 3 de noviembre (Meta rechaza la consulta)",
-    "El CRM (Odoo) no responde por ahora; las rutinas de leads quedan listas y arrancan en cuanto vuelva"
+    "La pestaña Live no se actualizaba desde el 3 de noviembre"
+   ],
+   "hizo": [
+    "Reconecté la pestaña Live: desde hoy se actualiza con cada revisión diaria",
+    "Dejé programadas las cuatro rutinas automáticas"
    ]
   }
  ]

@@ -500,7 +500,7 @@ const R={
   <div class="lgrid">${cards}</div>
   ${R.liveOdoo()}
   <div class="card"><div class="hd"><div><h2>Día por día</h2><p class="sub">Últimos siete días por campaña. El día de hoy sigue acumulando.</p></div></div><div class="tbl"><table class="lt"><thead><tr><th class="l">Día</th><th class="l">Campaña</th><th>Gasto</th><th>Conv.</th><th>Costo</th><th>Impresiones</th><th>Clics</th><th>CTR</th></tr></thead><tbody>${rows}</tbody></table></div></div>
-  <p class="src">Las cifras vienen directo de Meta Ads y pueden ajustarse unas horas después (Meta termina de atribuir conversaciones hasta 7 días). Se actualizan solas cada 3 horas desde GitHub. En el reporte mensual, la campaña del Open House se suma a Tábita; aquí cada campaña aparece por separado.</p>`},
+  <p class="src">Las cifras vienen directo de Meta Ads y pueden ajustarse unas horas después (Meta termina de atribuir conversaciones hasta 7 días). Se actualizan solas con la revisión de cada mañana. En el reporte mensual, la campaña del Open House se suma a Tábita; aquí cada campaña aparece por separado.</p>`},
 
  liveOdoo(){if(!LEADS)return '';const now=new Date();const L=LEADS,T=L.totalCampanas;const u=new Date(L.actualizado);const lm=Math.max(0,Math.round((now-u)/60000));const lago=lm<60?`hace ${lm} min`:lm<1440?`hace ${Math.round(lm/60)} h`:`hace ${Math.round(lm/1440)} d`;const stale2=lm>24*60;
     const devs=L.desarrollos.filter(d=>['tabita','ameka','aurum'].includes(d.id));

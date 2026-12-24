@@ -1,340 +1,139 @@
 {
- "actualizado": "2026-11-03T07:25-06:00",
+ "actualizado": "2026-12-24T09:38-06:00",
  "fuente": "Meta Ads · conversaciones de WhatsApp iniciadas (7 días)",
  "automatico": true,
  "campanas": [
   {
-   "id": "120251063801410373",
-   "nombre": "Tábita",
-   "nombreCompleto": "Tábita · WhatsApp · Prueba Sep-2026",
-   "cuenta": "Grupo Trezco",
-   "autorizado": 16770,
-   "estado": "ACTIVE",
-   "presupuestoDiario": 100.0,
-   "fin": "2026-11-07",
-   "acumulado": {
-    "gasto": 15936.39,
-    "conversaciones": 127,
-    "impresiones": 149464,
-    "clics": 4131
-   },
-   "dias": [
-    {
-     "fecha": "2026-10-28",
-     "gasto": 285.98,
-     "conversaciones": 5,
-     "impresiones": 1791,
-     "clics": 93
-    },
-    {
-     "fecha": "2026-10-29",
-     "gasto": 290.57,
-     "conversaciones": 4,
-     "impresiones": 1129,
-     "clics": 71
-    },
-    {
-     "fecha": "2026-10-30",
-     "gasto": 236.97,
-     "conversaciones": 0,
-     "impresiones": 1017,
-     "clics": 39
-    },
-    {
-     "fecha": "2026-10-31",
-     "gasto": 194.42,
-     "conversaciones": 0,
-     "impresiones": 1100,
-     "clics": 54
-    },
-    {
-     "fecha": "2026-11-01",
-     "gasto": 258.96,
-     "conversaciones": 3,
-     "impresiones": 1797,
-     "clics": 73
-    },
-    {
-     "fecha": "2026-11-02",
-     "gasto": 122.6,
-     "conversaciones": 0,
-     "impresiones": 1045,
-     "clics": 40
-    },
-    {
-     "fecha": "2026-11-03",
-     "gasto": 3.44,
-     "conversaciones": 0,
-     "impresiones": 47,
-     "clics": 0
-    }
-   ]
-  },
-  {
-   "id": "120251063806180373",
+   "id": "120252092388900373",
    "nombre": "Ameka",
-   "nombreCompleto": "Ameka · WhatsApp · Prueba Sep-2026",
+   "nombreCompleto": "Ameka · WhatsApp · Nov-2026",
    "cuenta": "Grupo Trezco",
-   "autorizado": 17100,
+   "autorizado": 15000,
    "estado": "ACTIVE",
-   "presupuestoDiario": 315.0,
-   "fin": "2026-11-10",
+   "presupuestoDiario": 385.0,
+   "fin": "2027-01-04",
    "acumulado": {
-    "gasto": 14638.97,
-    "conversaciones": 159,
-    "impresiones": 129130,
-    "clics": 5397
+    "gasto": 10517.92,
+    "conversaciones": 71,
+    "impresiones": 68438,
+    "clics": 1589
    },
    "dias": [
     {
-     "fecha": "2026-10-28",
-     "gasto": 285.5,
-     "conversaciones": 5,
-     "impresiones": 2376,
-     "clics": 171
+     "fecha": "2026-12-18",
+     "gasto": 263.61,
+     "conversaciones": 0,
+     "impresiones": 1650,
+     "clics": 36
     },
     {
-     "fecha": "2026-10-29",
-     "gasto": 207.68,
+     "fecha": "2026-12-19",
+     "gasto": 352.74,
+     "conversaciones": 1,
+     "impresiones": 2751,
+     "clics": 65
+    },
+    {
+     "fecha": "2026-12-20",
+     "gasto": 386.24,
      "conversaciones": 3,
-     "impresiones": 1468,
-     "clics": 101
+     "impresiones": 2724,
+     "clics": 87
     },
     {
-     "fecha": "2026-10-30",
-     "gasto": 289.88,
-     "conversaciones": 3,
-     "impresiones": 1908,
-     "clics": 75
-    },
-    {
-     "fecha": "2026-10-31",
-     "gasto": 281.27,
+     "fecha": "2026-12-21",
+     "gasto": 575.7,
      "conversaciones": 5,
-     "impresiones": 2688,
-     "clics": 109
+     "impresiones": 3939,
+     "clics": 118
     },
     {
-     "fecha": "2026-11-01",
-     "gasto": 405.61,
-     "conversaciones": 2,
-     "impresiones": 3829,
-     "clics": 167
-    },
-    {
-     "fecha": "2026-11-02",
-     "gasto": 223.38,
+     "fecha": "2026-12-22",
+     "gasto": 506.94,
      "conversaciones": 4,
-     "impresiones": 2140,
-     "clics": 133
+     "impresiones": 3434,
+     "clics": 83
     },
     {
-     "fecha": "2026-11-03",
-     "gasto": 47.62,
-     "conversaciones": 0,
-     "impresiones": 209,
-     "clics": 7
-    }
-   ]
-  },
-  {
-   "id": "120252373956470072",
-   "nombre": "Aurum",
-   "nombreCompleto": "Aurum · WhatsApp · Nov-2026",
-   "cuenta": "AURUM APARTMENTS",
-   "autorizado": 18000,
-   "estado": "ACTIVE",
-   "presupuestoDiario": 600.0,
-   "fin": "",
-   "acumulado": {
-    "gasto": 443.36,
-    "conversaciones": 5,
-    "impresiones": 3452,
-    "clics": 68
-   },
-   "dias": [
-    {
-     "fecha": "2026-10-28",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
+     "fecha": "2026-12-23",
+     "gasto": 352.9,
+     "conversaciones": 2,
+     "impresiones": 2488,
+     "clics": 63
     },
     {
-     "fecha": "2026-10-29",
-     "gasto": 0.0,
+     "fecha": "2026-12-24",
+     "gasto": 32.8,
      "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-10-30",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-10-31",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-11-01",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-11-02",
-     "gasto": 397.86,
-     "conversaciones": 5,
-     "impresiones": 3012,
-     "clics": 66
-    },
-    {
-     "fecha": "2026-11-03",
-     "gasto": 45.5,
-     "conversaciones": 0,
-     "impresiones": 440,
+     "impresiones": 145,
      "clics": 2
     }
    ]
   },
   {
-   "id": "120251766902520373",
-   "nombre": "Tábita · Cochinita",
-   "nombreCompleto": "Tábita · COCHINITA · ASESORES 28 OCT · Depa 2 rec",
-   "cuenta": "Grupo Trezco",
-   "autorizado": 400,
-   "estado": "ENDED",
-   "presupuestoDiario": 0,
-   "fin": "2026-10-28",
-   "acumulado": {
-    "gasto": 393.93,
-    "conversaciones": 3,
-    "impresiones": 1948,
-    "clics": 129
-   },
-   "dias": [
-    {
-     "fecha": "2026-10-28",
-     "gasto": 59.46,
-     "conversaciones": 1,
-     "impresiones": 303,
-     "clics": 24
-    },
-    {
-     "fecha": "2026-10-29",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-10-30",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-10-31",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-11-01",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-11-02",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-11-03",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    }
-   ]
-  },
-  {
-   "id": "120251875954630373",
-   "nombre": "Tábita · Rifa Viaje",
-   "nombreCompleto": "Tábita · RIFA VIAJE · ASESORES 4 NOV",
-   "cuenta": "Grupo Trezco",
-   "autorizado": 320,
+   "id": "120253146013880072",
+   "nombre": "Aurum",
+   "nombreCompleto": "Aurum · WhatsApp · Dic-2026",
+   "cuenta": "AURUM APARTMENTS",
+   "autorizado": 26000,
    "estado": "ACTIVE",
-   "presupuestoDiario": 0,
-   "fin": "2026-11-04",
+   "presupuestoDiario": 850.0,
+   "fin": "2027-01-08",
    "acumulado": {
-    "gasto": 130.21,
-    "conversaciones": 4,
-    "impresiones": 716,
-    "clics": 61
+    "gasto": 13020.13,
+    "conversaciones": 126,
+    "impresiones": 39459,
+    "clics": 2072
    },
    "dias": [
     {
-     "fecha": "2026-10-28",
-     "gasto": 0.0,
+     "fecha": "2026-12-18",
+     "gasto": 645.62,
+     "conversaciones": 5,
+     "impresiones": 1829,
+     "clics": 76
+    },
+    {
+     "fecha": "2026-12-19",
+     "gasto": 831.03,
+     "conversaciones": 5,
+     "impresiones": 2229,
+     "clics": 91
+    },
+    {
+     "fecha": "2026-12-20",
+     "gasto": 832.4,
+     "conversaciones": 13,
+     "impresiones": 3183,
+     "clics": 192
+    },
+    {
+     "fecha": "2026-12-21",
+     "gasto": 1131.24,
+     "conversaciones": 14,
+     "impresiones": 3361,
+     "clics": 280
+    },
+    {
+     "fecha": "2026-12-22",
+     "gasto": 1227.16,
+     "conversaciones": 14,
+     "impresiones": 4414,
+     "clics": 269
+    },
+    {
+     "fecha": "2026-12-23",
+     "gasto": 678.33,
+     "conversaciones": 8,
+     "impresiones": 5467,
+     "clics": 171
+    },
+    {
+     "fecha": "2026-12-24",
+     "gasto": 26.64,
      "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-10-29",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-10-30",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-10-31",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-11-01",
-     "gasto": 0.0,
-     "conversaciones": 0,
-     "impresiones": 0,
-     "clics": 0
-    },
-    {
-     "fecha": "2026-11-02",
-     "gasto": 91.89,
-     "conversaciones": 1,
-     "impresiones": 555,
-     "clics": 51
-    },
-    {
-     "fecha": "2026-11-03",
-     "gasto": 38.32,
-     "conversaciones": 3,
-     "impresiones": 161,
-     "clics": 10
+     "impresiones": 213,
+     "clics": 2
     }
    ]
   }

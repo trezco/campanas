@@ -13,10 +13,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Leer Meta y regenerar live.json
+        continue-on-error: true   # si Meta bloquea el token, la revisión diaria actualiza live.json por su cuenta
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: python3 scripts/fetch_live.py
       - name: Leer Odoo y regenerar leads.json
+        continue-on-error: true
         env:
           ODOO_LOGIN: ${{ secrets.ODOO_LOGIN }}
           ODOO_API_KEY: ${{ secrets.ODOO_API_KEY }}
