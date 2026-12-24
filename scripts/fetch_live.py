@@ -7,6 +7,7 @@ Variables de entorno:
 Cuentas y campañas se descubren solas: toda campaña ACTIVA, o pausada con gasto
 en los últimos 30 días, de las dos cuentas que usa Trezco.
 """
+import urllib.error
 import json, os, sys, datetime, zoneinfo, urllib.request, urllib.parse
 
 API = "https://graph.facebook.com/v23.0"
@@ -24,8 +25,17 @@ def get(path, **params):
     url = f"{API}/{path}?{urllib.parse.urlencode(params)}"
     out = []
     while url:
-        with urllib.request.urlopen(url, timeout=60) as r:
-            d = json.load(r)
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                d = json.load(r)
+        except urllib.error.HTTPError as e:
+            # Muestra el motivo que da Meta (sin el token) para poder diagnosticar
+            try:
+                err = json.load(e).get("error", {})
+                print("META_ERROR", e.code, err.get("type"), err.get("code"), err.get("error_subcode"), err.get("message"))
+            except Exception:
+                print("META_ERROR", e.code)
+            raise
         if "data" not in d:
             return d
         out += d["data"]
