@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-24T09:30:35-06:00",
+ "actualizado": "2026-12-25T07:18:29-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 1,
+  "corridas": 2,
   "automaticas": 2,
-  "propuestas": 0,
-  "mejoras": 0
+  "propuestas": 1,
+  "mejoras": 1
  },
  "rutinas": [
   {
@@ -34,6 +34,30 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2026-12-25T07:18:29-06:00",
+   "tarea": "vigia",
+   "titulo": "Todo en ritmo; Nochebuena frenó la entrega: Aurum gastó $314 de $850",
+   "estado": "ok",
+   "reviso": [
+    "Las dos cuentas de Meta: campañas, conjuntos y anuncios activos; gasto de hoy, ayer y 7 días; errores, rechazos e historial de cambios",
+    "Ritmo de gasto contra la fecha de fin de Ameka (4 ene) y Aurum (8 ene)"
+   ],
+   "encontro": [
+    "Sin errores ni anuncios rechazados en ninguna cuenta; ningún cambio hecho por personas desde el 23 dic",
+    "Aurum: 60 conversaciones en 7 días a $94 (la semana anterior $124). Los dos anuncios con precio que quedaron desde el 22 dic van a $106 por conversación, sin señales de fatiga (frecuencia 1.9)",
+    "Aurum en Nochebuena: $314 gastados de $850 y 1 conversación. Causa: la gente dejó de dar clic (de 3% a 1.5%) aunque el anuncio salió más barato; es efecto del día festivo, no del anuncio. Ritmo del periodo intacto: quedan $12,688 para 15 días, $846 diarios contra $850",
+    "Ameka: 15 conversaciones en 7 días a $173 (semana anterior $183). El anuncio PERFIL trae 11 de las 15 a $118; el de APARTAR cuesta $337 porque casi nadie le da clic desde que salió (1.5% contra 2.6% del conjunto): es creativo débil, no cansancio",
+    "Ameka en ritmo: quedan $4,363 para 11 días, $397 diarios contra $385 (+3%)",
+    "Tábita sigue en pausa por decisión del equipo; no se toca"
+   ],
+   "propone": [
+    "Aurum: armar en pausa un segundo conjunto que haga la pregunta de forma de pago antes de abrir el chat y optimice a clientes potenciales, con $250 de los $850 diarios durante 14 días, para filtrar interesados sin presupuesto"
+   ],
+   "mejora": [
+    "Revisé la lista fechada de cambios de Meta Ads de noviembre y diciembre: ninguno afecta anuncios a WhatsApp ni la categoría Vivienda. Nada que ajustar"
+   ]
+  },
   {
    "fecha": "2026-12-24T09:30:35-06:00",
    "tarea": "sistema",

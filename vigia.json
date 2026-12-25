@@ -3,34 +3,54 @@
   {
    "campana": "Tábita",
    "semaforo": "pausa",
-   "fecha": "2026-12-24T09:47:00-06:00",
-   "nota": "En pausa por decisión del equipo; vuelve con videos nuevos."
+   "fecha": "2026-12-25T07:18:29-06:00",
+   "gastado": 9089.0,
+   "autorizado": 9286.0,
+   "fin": "2026-12-12",
+   "nota": "En pausa desde el 11 dic por decisión del equipo; vuelve con videos nuevos cuando se defina el siguiente periodo."
   },
   {
    "campana": "Ameka",
    "semaforo": "amarillo",
-   "fecha": "2026-12-24T09:47:00-06:00",
-   "costo": 165.0,
-   "gastado": 10518.0,
+   "fecha": "2026-12-25T07:18:29-06:00",
+   "costo": 173.0,
+   "gastado": 10651.0,
    "autorizado": 15000.0,
-   "ritmo": "en ritmo",
+   "ritmo": "+3%",
    "fin": "2027-01-04",
-   "nota": "Gasta lo planeado. El costo por conversación de la semana quedó apenas arriba del objetivo de $160."
+   "nota": "15 conversaciones en 7 días a $173, algo arriba del objetivo de $160. Un anuncio (PERFIL) trae 11 de las 15 a $118; el de APARTAR sale a $337 y se pausa solo si rebasa el doble del promedio. Nochebuena gastó $150 de $385."
   },
   {
    "campana": "Aurum",
    "semaforo": "verde",
-   "fecha": "2026-12-24T09:47:00-06:00",
-   "costo": 91.0,
-   "gastado": 13020.0,
+   "fecha": "2026-12-25T07:18:29-06:00",
+   "costo": 94.0,
+   "gastado": 13356.0,
    "autorizado": 26000.0,
    "ritmo": "en ritmo",
    "fin": "2027-01-08",
-   "nota": "59 conversaciones en 7 días, muy por debajo del costo objetivo. Se vigila la calidad de los interesados."
+   "nota": "60 conversaciones en 7 días a $94. Los dos anuncios con precio (desde el 22 dic) van a $106. Nochebuena fue floja: $314 gastados de $850 y 1 conversación; se vigila que la entrega se recupere."
   }
  ],
  "acciones": [],
- "propuestas": [],
- "fuentes": [],
- "actualizado": "2026-12-24T09:47:00-06:00"
+ "propuestas": [
+  {
+   "id": 1,
+   "fecha": "2026-12-25",
+   "campana": "Aurum",
+   "texto": "Armar en pausa un segundo conjunto de Aurum (solo Mérida, mismos 2 anuncios con precio) que optimice a clientes potenciales y haga la pregunta de forma de pago antes de abrir el chat; probarlo 14 días con 50 de los 50 diarios, sin subir el tope de $26,000.",
+   "estado": "pendiente",
+   "porque": "El costo ya es bueno ($94 por conversación en 7 días, 60 conversaciones), pero el equipo reporta interesados sin presupuesto para un departamento desde $5,560,000. Optimizar a conversación trae volumen, no calidad. La idea se aprobó el 11 dic y sigue sin ejecutarse."
+  }
+ ],
+ "fuentes": [
+  {
+   "fecha": "2026-12-25",
+   "url": "https://blog.adaptivemarketers.com/meta-ads-updates.html",
+   "titulo": "Meta Ads Updates 2026: lista fechada de cambios (nov–dic 2026)",
+   "aplica": false,
+   "nota": "Ningún cambio de noviembre o diciembre toca anuncios a WhatsApp ni la categoría Vivienda; los cambios son de apps, catálogo y herramientas. Nada que ajustar en Trezco."
+  }
+ ],
+ "actualizado": "2026-12-25T07:18:29-06:00"
 }
