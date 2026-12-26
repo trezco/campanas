@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-25T07:18:29-06:00",
+ "actualizado": "2026-12-26T07:15:20-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 2,
+  "corridas": 3,
   "automaticas": 2,
   "propuestas": 1,
-  "mejoras": 1
+  "mejoras": 2
  },
  "rutinas": [
   {
@@ -34,6 +34,22 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2026-12-26T07:15:20-06:00",
+   "tarea": "vigia",
+   "titulo": "Sin lectura de Meta hoy: cifras vigentes al 25 dic; campañas siguen con sus topes",
+   "estado": "ok",
+   "reviso": [
+    "Memoria del vigía, propuestas abiertas y una fuente nueva sobre anuncios a WhatsApp"
+   ],
+   "encontro": [
+    "Hoy no hubo lectura de las cuentas de Meta, así que las cifras y los semáforos de la página son los del 25 dic. No se hizo ningún cambio",
+    "Las campañas activas siguen protegidas por lo ya configurado: Ameka con tope de $15,000 y fin el 4 ene; Aurum con tope de $26,000 y fin el 8 ene. Tábita sigue en pausa por decisión del equipo"
+   ],
+   "mejora": [
+    "Guía oficial de WhatsApp Business (actualizada el 16 nov): optimizar a clientes potenciales en lugar de a conversaciones bajó 24% el costo por lead en un experimento de Meta con 116,000 campañas. Respalda la propuesta ya abierta para Aurum; no se abre una nueva"
+   ]
+  },
   {
    "fecha": "2026-12-25T07:18:29-06:00",
    "tarea": "vigia",
