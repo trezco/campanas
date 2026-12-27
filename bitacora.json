@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-26T07:15:20-06:00",
+ "actualizado": "2026-12-27T07:15:30-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 3,
+  "corridas": 4,
   "automaticas": 2,
   "propuestas": 1,
-  "mejoras": 2
+  "mejoras": 3
  },
  "rutinas": [
   {
@@ -34,6 +34,22 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2026-12-27T07:15:30-06:00",
+   "tarea": "vigia",
+   "titulo": "Segundo día sin lectura de Meta: cifras al 25 dic; topes de $15,000 y $26,000 vigentes",
+   "estado": "ok",
+   "reviso": [
+    "Memoria del vigía, propuestas abiertas y una fuente nueva sobre calificación de interesados en anuncios a WhatsApp"
+   ],
+   "encontro": [
+    "Hoy tampoco hubo lectura de las cuentas de Meta (segundo día): las cifras y los semáforos de la página son los del 25 dic. No se hizo ningún cambio y ya se avisó al responsable para restablecer la lectura",
+    "Las campañas activas siguen acotadas por lo ya configurado: Ameka con tope de $15,000 y fin el 4 ene; Aurum con tope de $26,000 y fin el 8 ene. Tábita sigue en pausa por decisión del equipo"
+   ],
+   "mejora": [
+    "Análisis de Rework sobre el objetivo de clientes potenciales en anuncios a WhatsApp: recomienda 3 a 5 preguntas de opción múltiple antes del chat y dar 2 a 3 semanas para que Meta aprenda antes de comparar. Afina la propuesta abierta de Aurum (la prueba debería durar 3 semanas, no 2); no se abre una nueva"
+   ]
+  },
   {
    "fecha": "2026-12-26T07:15:20-06:00",
    "tarea": "vigia",
