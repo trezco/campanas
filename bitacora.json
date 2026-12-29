@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-27T07:15:30-06:00",
+ "actualizado": "2026-12-29T15:15:25-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 4,
+  "corridas": 5,
   "automaticas": 2,
   "propuestas": 1,
   "mejoras": 3
@@ -34,6 +34,20 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2026-12-29T15:15:25-06:00",
+   "tarea": "vigia",
+   "titulo": "Sin lectura de Meta desde el 26 dic; topes de $15,000 y $26,000 siguen vigentes",
+   "estado": "alerta",
+   "reviso": [
+    "Memoria del vigía, propuestas abiertas y el acceso de lectura a las dos cuentas de Meta"
+   ],
+   "encontro": [
+    "La guardia de tarde no pudo leer las cuentas de Meta: no hay lectura desde el 26 dic, así que las cifras, la pestaña Live y los semáforos de la página siguen siendo los del 25 dic. No se hizo ningún cambio en las campañas",
+    "Las campañas activas siguen acotadas por lo ya configurado: Ameka a $385 diarios con tope de $15,000 y fin el 4 ene; Aurum a $850 diarios con tope de $26,000 y fin el 8 ene. Tábita sigue en pausa por decisión del equipo",
+    "Hace falta que el responsable restablezca el acceso de lectura a Meta para volver a vigilar costo por conversación, ritmo y anuncios antes del cierre de Ameka (quedan 7 días)"
+   ]
+  },
   {
    "fecha": "2026-12-27T07:15:30-06:00",
    "tarea": "vigia",
