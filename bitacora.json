@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T15:15:25-06:00",
+ "actualizado": "2026-12-30T07:15:26-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 5,
+  "corridas": 6,
   "automaticas": 2,
   "propuestas": 1,
-  "mejoras": 3
+  "mejoras": 4
  },
  "rutinas": [
   {
@@ -34,6 +34,23 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2026-12-30T07:15:26-06:00",
+   "tarea": "vigia",
+   "titulo": "Quinto día sin lectura de Meta; Ameka cierra el 4 ene con tope de $15,000",
+   "estado": "alerta",
+   "reviso": [
+    "Memoria del vigía, acciones pendientes de evaluar (ninguna), propuestas abiertas y una fuente nueva sobre anuncios a WhatsApp"
+   ],
+   "encontro": [
+    "Hoy tampoco se pudieron leer las cuentas de Meta (quinto día): las cifras, la pestaña Live y los semáforos de la página siguen siendo los del 25 dic. No se hizo ningún cambio en las campañas",
+    "Las campañas activas siguen acotadas por lo ya configurado: Ameka a $385 diarios con tope de $15,000 y fin el 4 ene (quedan 6 días); Aurum a $850 diarios con tope de $26,000 y fin el 8 ene (quedan 10 días). Tábita sigue en pausa por decisión del equipo",
+    "Hace falta que el responsable restablezca el acceso de lectura a Meta para confirmar costo por conversación y ritmo antes del cierre de Ameka; la revisión se retoma sola en cuanto vuelva"
+   ],
+   "mejora": [
+    "Search Engine Land: Meta amplió los anuncios en Estados de WhatsApp para que abran chat directo, solo en algunas regiones. Aún no aplica en México; se verificará si la ubicación aparece en las cuentas"
+   ]
+  },
   {
    "fecha": "2026-12-29T15:15:25-06:00",
    "tarea": "vigia",
