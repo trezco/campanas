@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-30T07:15:26-06:00",
+ "actualizado": "2026-12-31T07:15:20-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 6,
+  "corridas": 7,
   "automaticas": 2,
   "propuestas": 1,
-  "mejoras": 4
+  "mejoras": 5
  },
  "rutinas": [
   {
@@ -34,6 +34,23 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2026-12-31T07:15:20-06:00",
+   "tarea": "vigia",
+   "titulo": "Sexto día sin lectura de Meta; Ameka cierra en 5 días con tope de $15,000",
+   "estado": "alerta",
+   "reviso": [
+    "Memoria del vigía, acciones pendientes de evaluar (ninguna), propuestas abiertas y una fuente nueva sobre calidad de interesados"
+   ],
+   "encontro": [
+    "Hoy tampoco se pudieron leer las cuentas de Meta (sexto día, desde el 26 dic): las cifras, la pestaña Live y los semáforos de la página siguen siendo los del 25 dic. No se hizo ningún cambio en las campañas",
+    "Las campañas activas siguen acotadas por lo ya configurado: Ameka a $385 diarios con tope de $15,000 y fin el 4 ene (quedan 5 días); Aurum a $850 diarios con tope de $26,000 y fin el 8 ene (quedan 9 días). Tábita sigue en pausa por decisión del equipo",
+    "Sin lectura no se puede confirmar el costo por conversación ni corregir el ritmo antes del cierre de Ameka: hace falta que el responsable restablezca el acceso de lectura a Meta; la revisión se retoma sola en cuanto vuelva"
+   ],
+   "mejora": [
+    "Jon Loomer sobre calidad de interesados: buena parte depende del tiempo de respuesta y de vigilar que Meta no concentre el gasto en ubicaciones o edades baratas. Respalda los ajustes ya hechos en Aurum; al volver la lectura se revisará el desglose por ubicación en Ameka y Aurum"
+   ]
+  },
   {
    "fecha": "2026-12-30T07:15:26-06:00",
    "tarea": "vigia",
