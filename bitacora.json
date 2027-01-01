@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-31T07:15:20-06:00",
+ "actualizado": "2027-01-01T07:15:53-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 7,
+  "corridas": 8,
   "automaticas": 2,
   "propuestas": 1,
-  "mejoras": 5
+  "mejoras": 6
  },
  "rutinas": [
   {
@@ -34,6 +34,23 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2027-01-01T07:15:53-06:00",
+   "tarea": "vigia",
+   "titulo": "Séptimo día sin lectura de Meta; Ameka cierra en 4 días con tope de $15,000",
+   "estado": "alerta",
+   "reviso": [
+    "Memoria del vigía, acciones pendientes de evaluar (ninguna), propuestas abiertas (1, de Aurum, sigue vigente) y una fuente nueva sobre la categoría especial de Vivienda"
+   ],
+   "encontro": [
+    "Hoy tampoco se pudieron leer las cuentas de Meta (séptimo día, desde el 26 dic): las cifras, la pestaña Live y los semáforos de la página siguen siendo los del 25 dic. No se hizo ningún cambio en las campañas",
+    "Las campañas activas siguen acotadas por lo ya configurado: Ameka a $385 diarios con tope de $15,000 y fin el 4 ene (quedan 4 días, hoy incluido); Aurum a $850 diarios con tope de $26,000 y fin el 8 ene (quedan 8 días). Tábita sigue en pausa por decisión del equipo",
+    "Al 25 dic Ameka llevaba $10,651 de $15,000: a $385 diarios alcanzaría a gastar cerca de $14,500 al cierre, pero sin lectura no se puede confirmar ni corregir el ritmo. Hace falta que el responsable restablezca el acceso de lectura a Meta antes del 4 ene; la revisión se retoma sola en cuanto vuelva"
+   ],
+   "mejora": [
+    "Cambio técnico de Meta (vigente desde el 27 oct): al crear o copiar un conjunto en la categoría de Vivienda hay que declarar si usa o no público Advantage+, o Meta rechaza el alta. No afecta a lo que ya corre; se aplicará al armar el conjunto propuesto de Aurum y los conjuntos nuevos de enero"
+   ]
+  },
   {
    "fecha": "2026-12-31T07:15:20-06:00",
    "tarea": "vigia",
