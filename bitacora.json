@@ -1,11 +1,11 @@
 {
- "actualizado": "2027-01-01T07:15:53-06:00",
+ "actualizado": "2027-01-02T07:15:17-06:00",
  "desde": "2026-12-24",
  "contadores": {
-  "corridas": 8,
+  "corridas": 9,
   "automaticas": 2,
   "propuestas": 1,
-  "mejoras": 6
+  "mejoras": 7
  },
  "rutinas": [
   {
@@ -34,6 +34,23 @@
   }
  ],
  "entradas": [
+  {
+   "fecha": "2027-01-02T07:15:17-06:00",
+   "tarea": "vigia",
+   "titulo": "Octavo día sin lectura de Meta; Ameka cierra en 3 días con tope de $15,000",
+   "estado": "alerta",
+   "reviso": [
+    "Memoria del vigía, acciones pendientes de evaluar (ninguna), propuestas abiertas (1, de Aurum, sigue vigente) y un caso nuevo de una desarrolladora mexicana con anuncios a WhatsApp"
+   ],
+   "encontro": [
+    "Hoy tampoco se pudieron leer las cuentas de Meta (octavo día, desde el 26 dic): las cifras, la pestaña Live y los semáforos de la página siguen siendo los del 25 dic. No se hizo ningún cambio en las campañas",
+    "Las campañas activas siguen acotadas por lo ya configurado: Ameka a $385 diarios con tope de $15,000 y fin el 4 ene (quedan 3 días, hoy incluido); Aurum a $850 diarios con tope de $26,000 y fin el 8 ene (quedan 7 días). Tábita sigue en pausa por decisión del equipo",
+    "Ameka termina su periodo el lunes 4 ene sin que se haya podido confirmar costo por conversación ni ritmo desde el 25 dic (entonces llevaba $10,651 de $15,000). Hace falta que el responsable restablezca el acceso de lectura a Meta; la revisión se retoma sola en cuanto vuelva"
+   ],
+   "mejora": [
+    "Caso Lomas de Angelópolis (desarrolladora en Puebla): con anuncios a WhatsApp y respuesta automática inmediata, también fuera de horario, reportan 6 veces más citas al mes y un ciclo de venta 33% más corto. Son cifras propias de la empresa; se evaluará para Trezco cuando vuelva la lectura y se pueda medir el tiempo de respuesta real"
+   ]
+  },
   {
    "fecha": "2027-01-01T07:15:53-06:00",
    "tarea": "vigia",
